@@ -1,5 +1,5 @@
 name: Build Manager
-# Trigger test builds
+# Trigger test buildsf
 on:
   push:
     branches: [ "main", "dev", "ci" ]
